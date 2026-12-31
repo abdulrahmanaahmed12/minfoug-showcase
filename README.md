@@ -8,7 +8,7 @@ Bahrain seen from space. See how hot your area gets in summer, how green it is, 
 - Tap any point: its heat, its plants, and since when it has been land
 - Find an area by what matters to you, and see the biggest changes
 - Compare two areas, rank all areas, download the figures, share a card or print a report
-- Arabic and English, works offline, nothing about you is collected to use it
+- Arabic and English, works offline, no account needed
 - Figures rebuilt monthly by an automated pipeline, with an alert when they change
 
 ![Map](images/map.png)
