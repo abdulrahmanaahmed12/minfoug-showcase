@@ -17,6 +17,14 @@ Bahrain seen from space. See how hot your area gets in summer, how green it is, 
 ![Compare](images/compare.png)
 <img src="images/point.png" width="390" alt="One tapped point">
 <img src="images/find.png" width="390" alt="Find an area">
-<img src="images/phone-arabic.png" width="390" alt="Arabic on a phone">
+
+## بالعربي
+
+![الخريطة](images/ar-map.png)
+![منطقة وحدة](images/ar-area.png)
+![الساحل](images/ar-coast.png)
+![المقارنة](images/ar-compare.png)
+<img src="images/ar-point.png" width="390" alt="نقطة ملموسة">
+<img src="images/ar-find.png" width="390" alt="دوّر لي منطقة">
 
 Built with TypeScript, Vite, a canvas map, and Python for the satellite processing.
